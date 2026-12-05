@@ -1,5 +1,3 @@
-# FCN 结构化票据条款单生成器
-
 <img src="./assets/banner.svg" width="100%" alt="banner" />
 
 ![Python](https://img.shields.io/badge/python-3.9%2B-3776AB?style=flat-square&logo=python&logoColor=white) ![License](https://img.shields.io/badge/license-MIT-2EA44F?style=flat-square) ![Zero Dependency](https://img.shields.io/badge/HTML-zero%20dependency-E87E28?style=flat-square) ![Build](https://img.shields.io/badge/build-none-lightgrey?style=flat-square)
