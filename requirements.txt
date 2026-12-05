@@ -1,0 +1,2 @@
+# 仅 PDF 需要（HTML 渲染零依赖）
+playwright>=1.40

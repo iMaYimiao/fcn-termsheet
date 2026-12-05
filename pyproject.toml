@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fcn-termsheet"
+version = "0.1.0"
+description = "FCN 结构化票据条款单生成器：把期权扫描结果渲染为客户可读的 HTML / PDF 条款单"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "iMaYimiao" }]
+keywords = ["fcn", "structured-notes", "options", "term-sheet", "finance"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Office/Business :: Financial :: Investment",
+]
+
+[project.optional-dependencies]
+pdf = ["playwright>=1.40"]
+
+[project.scripts]
+fcn-termsheet = "fcn_termsheet.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
